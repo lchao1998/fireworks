@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/">
+        <file>main.qml</file>
+        <file>back.jpg</file>
+        <file>sound.wav</file>
+        <file>glowdot.png</file>
+        <file>star.png</file>
+        <file>logo.ico</file>
+        <file>love.png</file>
+    </qresource>
+</RCC>

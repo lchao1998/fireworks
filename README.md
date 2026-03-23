@@ -1,2 +1,2 @@
 # fireworks
-一个QT实现的烟花应用
+Beautiful fireworks effect based on Qt and QML
